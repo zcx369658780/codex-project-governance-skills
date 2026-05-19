@@ -1,0 +1,15 @@
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+*.keystore
+node_modules/
+vendor/
+.DS_Store
+Thumbs.db
+logs/
+tmp/
+dist/
+build/

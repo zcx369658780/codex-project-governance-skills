@@ -1,0 +1,12 @@
+{
+  "name": "codex-project-governance-skills",
+  "version": "0.1.0",
+  "description": "Neutral project governance workflow skills for Codex and coding agents.",
+  "license": "MIT",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Project Governance Skills",
+    "shortDescription": "Workflow skills for scope, evidence, handoff, and blocker control.",
+    "category": "Productivity"
+  }
+}
